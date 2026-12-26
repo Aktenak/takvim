@@ -14,7 +14,7 @@ own window, reads `.ics` files you import, and restores backups.
 
 ### Supported versions
 
-Only the [latest release](https://github.com/tungarix/takvim/releases/latest)
+Only the [latest release](https://github.com/Aktenak/takvim/releases/latest)
 gets security fixes. If you are on an older version, update first and check
 whether the problem is still there.
 
@@ -23,7 +23,7 @@ whether the problem is still there.
 **Please do not open a public issue for a security problem.**
 
 Use GitHub's private reporting instead:
-**[Report a vulnerability](https://github.com/tungarix/takvim/security/advisories/new)**
+**[Report a vulnerability](https://github.com/Aktenak/takvim/security/advisories/new)**
 (repository → *Security* tab → *Report a vulnerability*). Only the maintainer
 sees the report.
 
@@ -86,7 +86,7 @@ yedekleri geri yükler.
 ### Desteklenen sürümler
 
 Güvenlik düzeltmeleri yalnızca
-[son sürüme](https://github.com/tungarix/takvim/releases/latest) gelir. Eski
+[son sürüme](https://github.com/Aktenak/takvim/releases/latest) gelir. Eski
 bir sürümdeysen önce güncelle, sorun hâlâ varsa bildir.
 
 ### Açık bildirme
@@ -94,7 +94,7 @@ bir sürümdeysen önce güncelle, sorun hâlâ varsa bildir.
 **Güvenlik sorunu için lütfen herkese açık issue açma.**
 
 Bunun yerine GitHub'ın özel bildirimini kullan:
-**[Güvenlik açığı bildir](https://github.com/tungarix/takvim/security/advisories/new)**
+**[Güvenlik açığı bildir](https://github.com/Aktenak/takvim/security/advisories/new)**
 (depo → *Security* sekmesi → *Report a vulnerability*). Bildirimi yalnızca
 bakımcı görür.
 

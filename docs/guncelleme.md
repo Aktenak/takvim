@@ -13,7 +13,7 @@ Her release şu ADLARLA iki varlık içermeli; uygulama başka adı kabul etmez:
 Etiket `vX.Y.Z` (yalnız düz üç sayı); taslak ve ön sürümler yok sayılır.
 
 ## Ağ
-- Yalnız `api.github.com` (`/repos/tungarix/takvim/releases/latest`), `github.com/tungarix/takvim/releases/...`
+- Yalnız `api.github.com` (`/repos/Aktenak/takvim/releases/latest`), `github.com/Aktenak/takvim/releases/...`
   ve GitHub'ın varlık depolaması (`objects.githubusercontent.com`, `release-assets.githubusercontent.com`).
   Yönlendirmeler de aynı denetimden geçer. Yalnız `https`.
 - Günde en çok 1 denetim; `If-None-Match` (ETag) kullanılır. "Şimdi denetle" kullanıcının kendi isteğidir.

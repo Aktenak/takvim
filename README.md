@@ -1,8 +1,8 @@
 # Takvim
 
-[![CI](https://github.com/tungarix/takvim/actions/workflows/ci.yml/badge.svg)](https://github.com/tungarix/takvim/actions/workflows/ci.yml)
-[![Son sürüm](https://img.shields.io/github/v/release/tungarix/takvim)](https://github.com/tungarix/takvim/releases/latest)
-[![Lisans](https://img.shields.io/github/license/tungarix/takvim)](LICENSE)
+[![CI](https://github.com/Aktenak/takvim/actions/workflows/ci.yml/badge.svg)](https://github.com/Aktenak/takvim/actions/workflows/ci.yml)
+[![Son sürüm](https://img.shields.io/github/v/release/Aktenak/takvim)](https://github.com/Aktenak/takvim/releases/latest)
+[![Lisans](https://img.shields.io/github/license/Aktenak/takvim)](LICENSE)
 
 [English](#english) · [Türkçe](#türkçe)
 
@@ -34,7 +34,7 @@ desktop calendar app for Windows. Everything — events, tasks, calendars, backu
 stays on your own machine in a local SQLite database; there's no server,
 no sign-up, no cloud sync.
 
-- **Download:** grab `Takvim.exe` from the [latest release](https://github.com/tungarix/takvim/releases/latest) and double-click it. No installer, no Python needed.
+- **Download:** grab `Takvim.exe` from the [latest release](https://github.com/Aktenak/takvim/releases/latest) and double-click it. No installer, no Python needed.
 - **"Windows protected your PC" warning:** the `.exe` isn't code-signed, so SmartScreen warns on first run. Click **More info**, then **Run anyway** — it only appears once.
 - **Interface language:** the UI is fully Turkish or fully English, switched from **⚙ Settings → Language** (saved, page reloads). Default is Turkish.
 - **Tasks:** a to-do list in the sidebar. Plan a task for a day (no time) or for specific hours; a timed task becomes a block on the calendar grid. Drag a task from the list onto the grid, check it off in the list or on its block. The quick-add box also takes a `görev:` prefix (Turkish, like the rest of quick add). Tasks are exported and imported as `.ics` VTODO.
@@ -43,7 +43,7 @@ no sign-up, no cloud sync.
 - **Your data:** lives in `%LOCALAPPDATA%\Takvim\takvim.db` (SQLite); a backup copy is taken automatically on every launch and the last 7 days are kept. If the file ever gets damaged, Takvim offers on startup to go back to the latest healthy backup (the damaged file is set aside, not deleted).
 - **Known limitation:** the quick-add box always expects a Turkish sentence (e.g. "yarın 14:00 diş hekimi"), even in English mode — its parser only understands Turkish grammar; the placeholder text shows the expected format.
 - **License:** [MIT](LICENSE).
-- **Found a bug or have a suggestion?** Please open an [issue](https://github.com/tungarix/takvim/issues).
+- **Found a bug or have a suggestion?** Please open an [issue](https://github.com/Aktenak/takvim/issues).
 
 ### Verify your download
 
@@ -54,7 +54,7 @@ so you can confirm the file actually came from this repository's CI:
 
 ```powershell
 Get-FileHash .\Takvim.exe -Algorithm SHA256
-gh attestation verify .\Takvim.exe -R tungarix/takvim
+gh attestation verify .\Takvim.exe --owner tungarix
 ```
 
 (`gh attestation verify` needs the [GitHub CLI](https://cli.github.com/).)
@@ -213,7 +213,7 @@ Migration yazılmadı — sessizce geçilmedi, uyarıyla gözetim altına alınd
 
 ## 5. Kullanım
 
-> **İlk kurulum:** [Releases](https://github.com/tungarix/takvim/releases/latest) sayfasından `Takvim.exe`'yi indir, çift tıkla çalıştır. Kurulum yok, Python gerekmez.
+> **İlk kurulum:** [Releases](https://github.com/Aktenak/takvim/releases/latest) sayfasından `Takvim.exe`'yi indir, çift tıkla çalıştır. Kurulum yok, Python gerekmez.
 
 **"Windows bilgisayarınızı korudu" uyarısı çıkarsa:** `.exe` kod imzalama
 sertifikasıyla imzalanmadığı için Microsoft Defender SmartScreen ilk
@@ -239,7 +239,7 @@ geliyor; dosyanın gerçekten bu depodaki CI'dan geldiğini şöyle doğrulayabi
 
 ```powershell
 Get-FileHash .\Takvim.exe -Algorithm SHA256
-gh attestation verify .\Takvim.exe -R tungarix/takvim
+gh attestation verify .\Takvim.exe --owner tungarix
 ```
 
 (`gh attestation verify` için [GitHub CLI](https://cli.github.com/) gerekir.)

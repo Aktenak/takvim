@@ -19,11 +19,11 @@ body:
       description: >-
         v1.4.1'den itibaren ⚙ Ayarlar kutusunda "Takvim vX.Y.Z" olarak
         yazıyor. Daha eski sürümler sürümü göstermiyor; hangi `Takvim.exe`'yi
-        indirdiğini [Releases](https://github.com/tungarix/takvim/releases)
+        indirdiğini [Releases](https://github.com/Aktenak/takvim/releases)
         sayfasından kontrol et. / From v1.4.1 on, ⚙ Settings shows
         "Takvim vX.Y.Z". Older versions don't show it; check which
         `Takvim.exe` you downloaded on the
-        [Releases](https://github.com/tungarix/takvim/releases) page.
+        [Releases](https://github.com/Aktenak/takvim/releases) page.
       options:
         - v1.9.0
         - v1.8.0

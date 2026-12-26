@@ -2,7 +2,7 @@
 
 Bu proje [Keep a Changelog](https://keepachangelog.com/) biçimini ve
 [Semantic Versioning](https://semver.org/)'ı takip etmeye çalışır. Sürümler
-GitHub [Releases](https://github.com/tungarix/takvim/releases) sayfasında
+GitHub [Releases](https://github.com/Aktenak/takvim/releases) sayfasında
 `Takvim.exe` ekiyle yayınlanır.
 
 ## [Yayınlanmamış]
