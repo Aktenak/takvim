@@ -54,10 +54,11 @@ so you can confirm the file actually came from this repository's CI:
 
 ```powershell
 Get-FileHash .\Takvim.exe -Algorithm SHA256
-gh attestation verify .\Takvim.exe --owner tungarix
+gh attestation verify .\Takvim.exe -R Aktenak/takvim
 ```
 
-(`gh attestation verify` needs the [GitHub CLI](https://cli.github.com/).)
+(`gh attestation verify` needs the [GitHub CLI](https://cli.github.com/). For v1.11.1
+and earlier, use `--owner tungarix` instead of `-R Aktenak/takvim`.)
 Earlier releases (v1.4.0 and before) only ship a checksum, no attestation —
 they were built locally, before this workflow existed.
 
@@ -239,10 +240,11 @@ geliyor; dosyanın gerçekten bu depodaki CI'dan geldiğini şöyle doğrulayabi
 
 ```powershell
 Get-FileHash .\Takvim.exe -Algorithm SHA256
-gh attestation verify .\Takvim.exe --owner tungarix
+gh attestation verify .\Takvim.exe -R Aktenak/takvim
 ```
 
-(`gh attestation verify` için [GitHub CLI](https://cli.github.com/) gerekir.)
+(`gh attestation verify` için [GitHub CLI](https://cli.github.com/) gerekir. v1.11.1 ve
+öncesinde `-R Aktenak/takvim` yerine `--owner tungarix` yaz.)
 Daha eski sürümler (v1.4.0 ve öncesi) yalnızca özet içerir, attestation
 içermez — bu workflow var olmadan önce yerelde derlenmişlerdi.
 

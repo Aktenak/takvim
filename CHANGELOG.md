@@ -7,6 +7,11 @@ GitHub [Releases](https://github.com/Aktenak/takvim/releases) sayfasında
 
 ## [Yayınlanmamış]
 
+## [1.11.2] - 2026-12-26
+
+### Değişti
+- Güncelleme uyarılarındaki elle indirme adresi artık **github.com/Aktenak/takvim** (depo taşındı). Başka değişiklik yok.
+
 ## [1.11.1] - 2026-12-14
 
 ### Değişti
