@@ -23,7 +23,8 @@ Windows 11, PowerShell 5.1 (`&&` çalışmaz, `;` kullan). Sistem Python'unu de�
 - **Gerçek veri `%LOCALAPPDATA%/Takvim/takvim.db`.** Testte ve denemede kullanma: `:memory:` ya da `--demo`.
 - Uygulama kendi penceresinde açılır (pywebview + WebView2). Tarayıcıda açmak için `--tarayici`,
   arayüzsüz için `--no-browser`.
-- Kullanıcı `dist/Takvim.exe`'yi açıyor. Kod değişince exe eski kalır; derlemeden "kullanıcıda çalışıyor" deme.
+- Kullanıcı yayımlanan sürümü `%LOCALAPPDATA%/Programs/Takvim/Takvim.exe`'den açıyor. Kod değişince o exe eski
+  kalır; derlemeden "kullanıcıda çalışıyor" deme. Yerel derleme `dist/Takvim.exe`'ye çıkar.
 - Sürüm çıkarma adımları: `docs/kurallar/surum.md`.
 - Bağımlılık eklemeden önce sor. Var olanların gerekçesi: `docs/kurallar/bagimliliklar.md`
   (`tzdata` Windows'ta zorunlu, kaldırma).
