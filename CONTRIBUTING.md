@@ -57,8 +57,8 @@ A pull request should pass all of them. CI runs them for you on every push.
 
 ### Rules that matter
 
-The full list, with the reasons, is in [AGENTS.md](AGENTS.md) (Turkish).
-It is also the guide for AI coding agents. The ones you will meet first:
+The full list, with the reasons, is in [docs/kurallar](docs/kurallar) (Turkish).
+[AGENTS.md](AGENTS.md) says which file to read, and is also the guide for AI coding agents. The ones you will meet first:
 
 - **Architecture:** `core/` is pure logic. It never imports `store/`, `ics/`
   or `ui/`, and does no I/O. The other direction is fine.
@@ -139,8 +139,8 @@ Pull request'in hepsini geçmeli. CI her push'ta bunları senin yerine çalışt
 
 ### Önemli kurallar
 
-Gerekçeleriyle tam liste [AGENTS.md](AGENTS.md)'de. Bu dosya AI kodlama
-ajanları için de rehber. İlk karşılaşacakların:
+Gerekçeleriyle tam liste [docs/kurallar](docs/kurallar) klasöründe. Hangi dosyanın
+okunacağını [AGENTS.md](AGENTS.md) söyler; o dosya AI kodlama ajanları için de rehber. İlk karşılaşacakların:
 
 - **Mimari:** `core/` saf mantıktır; `store/`, `ics/` ya da `ui/` import etmez,
   I/O yapmaz. Tersi serbest.
